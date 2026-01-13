@@ -1,0 +1,172 @@
+/* ---------- 全域設定 ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Sans TC", Arial, sans-serif;
+  background-color: #d5c9b4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- 導覽列 ---------- */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  background-color: #ffffff;
+  padding: 16px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.nav a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #6b8afd;
+  transition: width 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* ---------- 首頁 ---------- */
+.home {
+  max-width: 900px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.home h1 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+}
+
+.home p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.home img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+  margin-top: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- 作品頁 ---------- */
+.works {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.works h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.works-container {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.pic{
+  width: 450px;
+  height: auto;
+}
+.work-card {
+  flex: 1 1 calc(50% - 24px);
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.work-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.work-card p {
+  color: #555;
+}
+
+.work-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- 關於我 ---------- */
+.about {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.about h1 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+.about p {
+  margin-bottom: 24px;
+  color: #555;
+}
+
+.about ul {
+  list-style: none;
+}
+
+.about li {
+  background-color: #ffffff;
+  padding: 14px 20px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ---------- RWD：800px ---------- */
+@media screen and (max-width: 800px) {
+  .work-card {
+    flex: 1 1 100%;
+  }
+
+  .home h1 {
+    font-size: 2rem;
+  }
+}
+
+/* ---------- RWD：400px ---------- */
+@media screen and (max-width: 400px) {
+  .nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .home {
+    margin: 40px auto;
+  }
+
+  .home p {
+    font-size: 1rem;
+  }
+}
